@@ -115,29 +115,29 @@ MotionBlurThreshold = saved.MotionBlurThreshold or 5
 CoinFarmEnabled = saved.CoinFarmEnabled == true
 
 -- CHARACTER & MISC STATS
-local CustomFOVEnabled = saved.CustomFOVEnabled == true
-local DEFAULT_WALKSPEED = 16
-local PlayerSpeed = saved.PlayerSpeed or DEFAULT_WALKSPEED
-local PlayerJump  = saved.PlayerJump  or 50
-local FlySpeed    = saved.FlySpeed    or 50
-local PlayerSpinSpeed = saved.PlayerSpinSpeed or 0
-local PlayerFOV   = saved.PlayerFOV   or 70
-local MaxZoomDist = saved.MaxZoomDist or 400
-local FpsCap      = saved.FpsCap      or 60
-local AimAssistPredictionEnabled = saved.AimAssistPredictionEnabled ~= false
-local AimAssistPrediction = saved.AimAssistPrediction or 150
-local OrbitSpeed = saved.OrbitSpeed or 60
-local LoopFlingTarget = nil
+CustomFOVEnabled = saved.CustomFOVEnabled == true
+DEFAULT_WALKSPEED = 16
+PlayerSpeed = saved.PlayerSpeed or DEFAULT_WALKSPEED
+PlayerJump  = saved.PlayerJump  or 50
+FlySpeed    = saved.FlySpeed    or 50
+PlayerSpinSpeed = saved.PlayerSpinSpeed or 0
+PlayerFOV   = saved.PlayerFOV   or 70
+MaxZoomDist = saved.MaxZoomDist or 400
+FpsCap      = saved.FpsCap      or 60
+AimAssistPredictionEnabled = saved.AimAssistPredictionEnabled ~= false
+AimAssistPrediction = saved.AimAssistPrediction or 150
+OrbitSpeed = saved.OrbitSpeed or 60
+LoopFlingTarget = nil
 
 -- Game-aware WalkSpeed state (lets game speed changes through instead of overriding everything)
-local wsOverrideActive = false
-local lastSeenSpeed = nil
-local gameOverrideSpeed = nil
+wsOverrideActive = false
+lastSeenSpeed = nil
+gameOverrideSpeed = nil
 
 -- NEW TROLLING STATS
-local OrbitTarget = nil
-local OrbitDistance = saved.OrbitDistance or 10
-local OrbitAngle = 0
+OrbitTarget = nil
+OrbitDistance = saved.OrbitDistance or 10
+OrbitAngle = 0
 
 local function SaveAllSettings()
 	safeWriteSettings({
